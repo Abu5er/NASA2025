@@ -1,10 +1,7 @@
 # How to Run
 
 1. Ensure Docker and Docker Compose are installed.
-2. Go to the project root directory:
-   ```
-   cd nasa-bio-dashboard
-   ```
+2. Go to the project root directory
 3. Start the services:
    ```
    docker-compose up --build
